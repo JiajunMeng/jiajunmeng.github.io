@@ -41,7 +41,8 @@ My research is in the area of industrial organization, quantitative marketing, a
 - Coming soon.
 
 # Honors and Awards
-- 12/2024, Best Paper Award, 2nd CMAU Big Data Marketing Forum.
+- 07/2026, Doctoral Excellence Academic Fund, Beihang University.
+- 12/2024, Annual Paper Award, 2nd CMAU Big Data Marketing Forum.
 - 06/2024, Outstanding Graduate of Beijing, China.
 
 # Academic Services
